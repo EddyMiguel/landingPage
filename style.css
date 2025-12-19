@@ -1,0 +1,4 @@
+body { font-family: Arial; margin: 0; background:#111; color:white; }
+header { text-align:center; padding:50px; background:#1e90ff; }
+section { padding:40px; max-width:900px; margin:auto; }
+footer { text-align:center; padding:20px; background:#222; }
